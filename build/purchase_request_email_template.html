@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Purchase Request</title>
+</head>
+<body style="margin:0; padding:0; background-color:#f2f4f7; font-family:Arial, Helvetica, sans-serif;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f2f4f7; padding:32px 0;">
+    <tr>
+      <td align="center">
+        <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="background-color:#ffffff; border-radius:8px; overflow:hidden; box-shadow:0 1px 4px rgba(0,0,0,0.08);">
+
+          <!-- Header -->
+          <tr>
+            <td style="background-color:#0b2545; padding:24px 32px;">
+              <span style="color:#ffffff; font-size:20px; font-weight:bold; letter-spacing:0.5px;">Synergy Portal</span>
+            </td>
+          </tr>
+
+          <!-- Accent bar -->
+          <tr>
+            <td style="height:4px; background-color:#1aa8a0; line-height:4px; font-size:0;">&nbsp;</td>
+          </tr>
+
+          <!-- Body -->
+          <tr>
+            <td style="padding:32px;">
+              <p style="margin:0 0 4px 0; font-size:13px; color:#888888; letter-spacing:0.5px; text-transform:uppercase;">
+                New Purchase Request
+              </p>
+              <p style="margin:0 0 24px 0; font-size:15px; color:#333333; line-height:1.5;">
+                A new purchase request has been submitted and is awaiting your review.
+              </p>
+
+              <!-- Summary card -->
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f7f9fb; border:1px solid #eaeaea; border-radius:6px; margin-bottom:24px;">
+                <tr>
+                  <td style="padding:16px 20px;">
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                      <tr>
+                        <td style="padding:6px 0; font-size:13px; color:#888888; width:140px; vertical-align:top;">Project Name</td>
+                        <td style="padding:6px 0; font-size:14px; color:#333333; font-weight:bold;">{{projectName}}</td>
+                      </tr>
+                      <tr>
+                        <td style="padding:6px 0; font-size:13px; color:#888888; vertical-align:top;">Requested By</td>
+                        <td style="padding:6px 0; font-size:14px; color:#333333;">{{requestedBy}}</td>
+                      </tr>
+                      <tr>
+                        <td style="padding:6px 0; font-size:13px; color:#888888; vertical-align:top;">Requested On</td>
+                        <td style="padding:6px 0; font-size:14px; color:#333333;">{{requestedOn}}</td>
+                      </tr>
+                      <tr>
+                        <td style="padding:6px 0; font-size:13px; color:#888888; vertical-align:top;">Additional Comments</td>
+                        <td style="padding:6px 0; font-size:14px; color:#333333;">{{additionalComments}}</td>
+                      </tr>
+                      <tr>
+                        <td style="padding:6px 0; font-size:13px; color:#888888; width:140px; vertical-align:top;">Purchase Request(s)</td>
+                        <td style="padding:6px 0; font-size:14px; color:#333333; font-weight:bold;">{{purchaseRequest}}</td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- Line items -->
+              <p style="margin:0 0 12px 0; font-size:14px; color:#333333; font-weight:bold;">
+                Line Items
+              </p>
+
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse; margin-bottom:8px;">
+                <tr>
+                  <td style="padding:10px 12px; background-color:#0b2545; color:#ffffff; font-size:12px; font-weight:bold; text-transform:uppercase;">Item</td>
+                  <td style="padding:10px 12px; background-color:#0b2545; color:#ffffff; font-size:12px; font-weight:bold; text-transform:uppercase;">Description</td>
+                  <td align="right" style="padding:10px 12px; background-color:#0b2545; color:#ffffff; font-size:12px; font-weight:bold; text-transform:uppercase;">Qty</td>
+                  <td align="right" style="padding:10px 12px; background-color:#0b2545; color:#ffffff; font-size:12px; font-weight:bold; text-transform:uppercase;">Unit Price</td>
+                  <td align="right" style="padding:10px 12px; background-color:#0b2545; color:#ffffff; font-size:12px; font-weight:bold; text-transform:uppercase;">Amount</td>
+                </tr>
+                {{lineItemsRows}}
+                <tr>
+                  <td colspan="4" align="right" style="padding:12px; font-size:13px; color:#555555; font-weight:bold; border-top:2px solid #eaeaea;">Total</td>
+                  <td align="right" style="padding:12px; font-size:14px; color:#0b2545; font-weight:bold; border-top:2px solid #eaeaea;">{{totalAmount}}</td>
+                </tr>
+              </table>
+
+              <!-- No line items fallback (used when lineItemsRows is empty) -->
+              <!--
+              <p style="margin:0 0 24px 0; font-size:13px; color:#888888; font-style:italic;">No line items were included with this request.</p>
+              -->
+            </td>
+          </tr>
+
+          <!-- Divider -->
+          <tr>
+            <td style="padding:0 32px;">
+              <hr style="border:none; border-top:1px solid #eaeaea; margin:0;">
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td style="padding:20px 32px 28px 32px;">
+              <p style="margin:0; font-size:12px; color:#a0a0a0; line-height:1.5;">
+                This is an automated message from the Synergy Portal. Please do not reply to this email.
+              </p>
+            </td>
+          </tr>
+
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
